@@ -1,0 +1,48 @@
+<!-- demo2.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SmileCraft Dental Clinic</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black text-gray-200">
+
+<section class="py-20">
+<div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+<div>
+<h1 class="text-5xl font-bold text-red-500 mb-6">Premium Dental Care You Can Trust</h1>
+<p class="mb-6">Advanced dental solutions in Model Town, Ludhiana with modern technology.</p>
+<a href="tel:+919876543210" class="bg-red-600 px-6 py-3 rounded-lg">Call Now</a>
+</div>
+<img src="https://images.pexels.com/photos/3845757/pexels-photo-3845757.jpeg" alt="Dental clinic" class="rounded-xl shadow-xl">
+</div>
+</section>
+
+<section class="py-16 bg-gray-900">
+<div class="max-w-6xl mx-auto px-6 text-center">
+<h2 class="text-3xl font-bold text-red-500 mb-10">Our Expertise</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-black p-6 rounded-xl shadow-lg">
+<h3 class="text-xl font-semibold mb-3">Root Canal</h3>
+<p>Painless modern treatment.</p>
+</div>
+<div class="bg-black p-6 rounded-xl shadow-lg">
+<h3 class="text-xl font-semibold mb-3">Whitening</h3>
+<p>Bright confident smiles.</p>
+</div>
+<div class="bg-black p-6 rounded-xl shadow-lg">
+<h3 class="text-xl font-semibold mb-3">Implants</h3>
+<p>Permanent natural solutions.</p>
+</div>
+</div>
+</div>
+</section>
+
+<footer class="bg-black text-center py-6 border-t border-gray-800">
+© 2025 SmileCraft Dental Clinic
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!-- demo1.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SmileCraft Dental Clinic - Ludhiana</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-800">
+
+<!-- HERO -->
+<section class="bg-blue-50 py-16">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <h1 class="text-4xl md:text-5xl font-bold text-blue-700 mb-4">
+        Confident Smiles Start Here in Ludhiana
+      </h1>
+      <p class="text-lg mb-6">
+        Trusted dental care with modern technology and gentle treatment.
+      </p>
+      <div class="flex gap-4">
+        <a href="tel:+919876543210" class="bg-blue-600 text-white px-6 py-3 rounded-lg shadow hover:bg-blue-700">Call Now</a>
+        <a href="#" class="border border-blue-600 text-blue-600 px-6 py-3 rounded-lg hover:bg-blue-600 hover:text-white">Book Appointment</a>
+      </div>
+    </div>
+    <img src="https://images.pexels.com/photos/3845757/pexels-photo-3845757.jpeg" alt="Modern dental clinic interior" class="rounded-xl shadow-lg">
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="py-16">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-10 text-blue-700">Our Services</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white rounded-xl shadow p-6">
+        <img src="https://images.pexels.com/photos/6627413/pexels-photo-6627413.jpeg" alt="Root Canal Treatment" class="rounded-lg mb-4">
+        <h3 class="font-semibold text-xl mb-2">Root Canal Treatment</h3>
+        <p>Safe and painless treatment to restore damaged teeth.</p>
+      </div>
+      <div class="bg-white rounded-xl shadow p-6">
+        <img src="https://images.pexels.com/photos/3881449/pexels-photo-3881449.jpeg" alt="Teeth Whitening" class="rounded-lg mb-4">
+        <h3 class="font-semibold text-xl mb-2">Teeth Whitening</h3>
+        <p>Professional whitening for a brighter confident smile.</p>
+      </div>
+      <div class="bg-white rounded-xl shadow p-6">
+        <img src="https://images.pexels.com/photos/5327585/pexels-photo-5327585.jpeg" alt="Dental Implants" class="rounded-lg mb-4">
+        <h3 class="font-semibold text-xl mb-2">Dental Implants</h3>
+        <p>Permanent and natural-looking tooth replacement solutions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="bg-blue-50 py-16">
+  <div class="max-w-5xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold mb-8 text-blue-700">Why Choose Us</h2>
+    <div class="grid md:grid-cols-4 gap-6">
+      <div>8+ Years Experience</div>
+      <div>2,000+ Happy Patients</div>
+      <div>Affordable Plans</div>
+      <div>Quick Appointment Support</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="py-16">
+  <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+    <img src="https://images.pexels.com/photos/3779696/pexels-photo-3779696.jpeg" alt="Dentist at work" class="rounded-xl shadow-lg">
+    <div>
+      <h2 class="text-3xl font-bold text-blue-700 mb-4">About SmileCraft</h2>
+      <p>
+        SmileCraft Dental Clinic has been serving families in Ludhiana with trusted and affordable dental care for over 8 years. We focus on patient comfort and long-term oral health.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="bg-blue-600 text-white py-12 text-center">
+  <h2 class="text-2xl font-bold mb-4">Book Your Dental Consultation Today</h2>
+  <a href="tel:+919876543210" class="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold">Call +91 98765 43210</a>
+</section>
+
+<!-- CONTACT -->
+<section class="py-16">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-blue-700 mb-6">Contact Us</h2>
+    <p>Model Town, Ludhiana, Punjab</p>
+    <p>Mon–Sat | 10:00 AM – 7:00 PM</p>
+    <iframe class="w-full h-64 mt-6 rounded-xl" src="https://maps.google.com/maps?q=Ludhiana&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+  </div>
+</section>
+
+<footer class="bg-gray-100 text-center py-6">
+  © 2025 SmileCraft Dental Clinic | Ludhiana, Punjab
+</footer>
+
+</body>
+</html>
